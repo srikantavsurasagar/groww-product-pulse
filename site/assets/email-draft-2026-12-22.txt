@@ -1,0 +1,45 @@
+To: (no recipient: draft only)
+Subject: Weekly Product Pulse + Customer Clarification — 22 Dec 2026
+
+Hi team,
+
+Please review the weekly product pulse and the customer clarification below. This is a draft. It has not been sent.
+
+WEEKLY PRODUCT PULSE
+
+Weekly Product Pulse: Groww
+Week of 22 Dec 2026. 682 one- to three-star reviews from 26 Oct 2026 to 21 Dec 2026 (App Store 77, Google Play 605).
+
+Summary of top themes
+User feedback is heavily dominated by Poor Support And Service with 270 reviews, followed by High Fees And Losses with 126 reviews. Trading Lag and Glitches also accounts for 114 reviews.
+1. Poor Support And Service: 270 reviews (40%)
+2. High Fees And Losses: 126 reviews (18%)
+3. Trading Lag and Glitches: 114 reviews (17%)
+
+Supporting quotes
+"Worst service by groww, no proper feedback or resolution for customer queries" (Google Play, 1 star, 7 Nov 2026)
+"They are overcharging people—the fees are the highest here." (Google Play, 1 star, 19 Nov 2026)
+"I am using it since 1.5 years but it's hanging now and lagging I cant trade as per my wish because it's stuck please look in this matter" (Google Play, 2 stars, 2 Nov 2026)
+
+Key observation
+Support and service issues have worsened significantly, rising from 104 earlier reviews to 166 recent reviews. Users continue to complain about trade charges on buy and sell orders.
+
+Action ideas
+1. Improve customer support response times and resolution quality.
+2. Investigate and address server lags to prevent trading execution delays.
+3. Clarify trade charges on buy and sell orders to reduce user confusion.
+
+CUSTOMER CLARIFICATION (REUSABLE SUPPORT SNIPPET)
+
+Trade charges on sell orders and how they reduce the amount you receive
+- Securities Transaction Tax is triggered by the sale or transfer of taxable securities and is paid by the seller based on the volume weighted average price or traded price.
+- SEBI turnover fees apply to all sale and purchase transactions in securities, charged at 0.0001 per cent of the price for non-debt securities and 0.000025 per cent for debt securities, and are payable by the participants.
+- Exchange transaction charges apply to buy and sell orders on NSE at 0.00307% and BSE at 0.00375%, and Investor Protection Fund Trust charges apply to buy and sell orders at 0.0001%.
+- Goods and Service Tax at 18.00% applies to stock broker services and is payable by clients, and GST also applies to brokerage, DP charges, exchange transaction charges, IPFT, SEBI turnover charges, delayed payment charges, DDPI charges, and KYC.
+- Rates are subject to change and the current rates are listed in the official pricing and tax schedules.
+
+Sources:
+https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies
+https://groww.in/pricing
+
+Last checked: 22 Dec 2026

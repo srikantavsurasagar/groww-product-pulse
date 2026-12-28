@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.secrets
+.vercel
+node_modules
+outputs
+public
+scripts
+tests
+demo
+README.md

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Groww weekly product pulse</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <h1>Groww weekly product pulse</h1>
+        <p class="muted">Reviews to themes, quotes and a fee explainer. Notion and Gmail actions run only after you approve them.</p>
+      </div>
+      <div class="top-actions">
+        <span id="session" class="session"></span>
+        <button id="run" type="button" class="primary" hidden>Run analysis</button>
+      </div>
+    </header>
+
+    <section id="login" class="card login-card" hidden>
+      <h2>Sign in to review approvals</h2>
+      <p class="muted">This dashboard can trigger Notion and Gmail actions. Sign in with your account to view proposals and record a decision.</p>
+      <form id="login-form" class="login-form">
+        <label>Username <input id="login-username" name="username" autocomplete="username" required /></label>
+        <label>Password <input id="login-password" name="password" type="password" autocomplete="current-password" required /></label>
+        <button class="primary" type="submit">Sign in</button>
+        <p id="login-error" class="error" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="status" class="pills" aria-live="polite" hidden></section>
+    <p id="message" class="message" role="status"></p>
+
+    <main id="app" class="grid" hidden>
+      <section class="card">
+        <h2>Top themes</h2>
+        <ol id="themes" class="list"><li class="muted">Run the analysis to see themes.</li></ol>
+      </section>
+      <section class="card">
+        <h2>Fee issue from reviews</h2>
+        <div id="fee" class="muted">No run yet.</div>
+      </section>
+      <section class="card wide">
+        <h2>User quotes</h2>
+        <div id="quotes" class="muted">No quotes yet.</div>
+      </section>
+      <section class="card wide">
+        <h2>Weekly product pulse</h2>
+        <pre id="pulse" class="muted">No pulse yet.</pre>
+      </section>
+      <section class="card wide">
+        <h2>Fee explainer</h2>
+        <div id="explainer" class="muted">No explainer yet.</div>
+      </section>
+      <section class="card wide approval" id="approval">
+        <h2>Approval: MCP actions</h2>
+        <p class="muted">Nothing is written to Notion and no email draft is created until you approve it here. Emails are never sent.</p>
+        <div id="actions" class="muted">No proposal yet.</div>
+      </section>
+      <section class="card wide">
+        <h2>Audit log</h2>
+        <pre id="audit" class="muted">No approvals recorded yet.</pre>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

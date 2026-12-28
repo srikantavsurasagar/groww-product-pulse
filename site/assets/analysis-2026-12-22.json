@@ -1,0 +1,291 @@
+{
+  "runAt": "2026-12-22T04:44:52.937Z",
+  "period": {
+    "weeks": 8,
+    "from": "2026-10-26",
+    "to": "2026-12-21"
+  },
+  "corpus": {
+    "total": 682,
+    "appStore": 77,
+    "playStore": 605
+  },
+  "midpoint": "2026-11-23",
+  "keywordCheck": {
+    "reviews": 682,
+    "feeMentions": 93,
+    "feeMentionsWithConfusionCue": 14
+  },
+  "themes": [
+    {
+      "rank": 1,
+      "id": 1,
+      "name": "Poor Support And Service",
+      "description": "Users complain about unhelpful customer service, slow withdrawals, app bugs resulting in financial losses, and difficulties with trading and account management.",
+      "dominantIssue": "bad customer support and financial transaction issues",
+      "size": 270,
+      "avgRating": 1.1814814814814816,
+      "earlierCount": 104,
+      "recentCount": 166,
+      "share": 0.39589442815249265,
+      "memberCount": 270
+    },
+    {
+      "rank": 2,
+      "id": 2,
+      "name": "High Fees And Losses",
+      "description": "Users complain about excessively high brokerage charges, hidden fees, taxes, server issues, and trading losses caused by app lags and order execution delays.",
+      "dominantIssue": "high brokerage and trading losses",
+      "size": 126,
+      "avgRating": 1.1349206349206349,
+      "earlierCount": 55,
+      "recentCount": 71,
+      "share": 0.18475073313782991,
+      "memberCount": 126
+    },
+    {
+      "rank": 3,
+      "id": 4,
+      "name": "Trading Lag and Glitches",
+      "description": "Users complain about app lagging, freezing, and failing to update live prices and charts during trading sessions, resulting in financial losses.",
+      "dominantIssue": "App lag and slow execution",
+      "size": 114,
+      "avgRating": 1.5964912280701755,
+      "earlierCount": 55,
+      "recentCount": 59,
+      "share": 0.16715542521994134,
+      "memberCount": 114
+    },
+    {
+      "rank": 4,
+      "id": 5,
+      "name": "App Stability And Performance",
+      "description": "Users complain about frequent app crashes, hanging screens, loading errors, and unresolved bugs that hinder usability.",
+      "dominantIssue": "Frequent crashes and loading errors",
+      "size": 111,
+      "avgRating": 1.5405405405405406,
+      "earlierCount": 41,
+      "recentCount": 70,
+      "share": 0.1627565982404692,
+      "memberCount": 111
+    },
+    {
+      "rank": 5,
+      "id": 3,
+      "name": "Ambiguous Feedback Reviews",
+      "description": "Users leave low or mixed ratings while only providing short, positive one-word text comments without specific details.",
+      "dominantIssue": "Ambiguous one-word text",
+      "size": 61,
+      "avgRating": 1.9836065573770492,
+      "earlierCount": 2,
+      "recentCount": 59,
+      "share": 0.08944281524926687,
+      "memberCount": 61
+    }
+  ],
+  "fees": {
+    "identified": "Trade charges on buy and sell orders",
+    "ranked": [
+      {
+        "category": "trade_charges",
+        "label": "Trade charges on buy and sell orders",
+        "mentions": 64,
+        "priceComplaints": 50,
+        "confusion": 10,
+        "earlierConfusion": 4,
+        "recentConfusion": 6,
+        "evidenceIds": [
+          "play-d7d69707-b6dd-4f66-af95-b0df97fa5067",
+          "play-55bd4655-37d0-4d6f-b2aa-8a6564942aaf",
+          "play-592eca07-e3d4-4941-be32-efebbe31184d",
+          "play-8b32ef7d-df00-4bbc-a203-af93b4a2bd32",
+          "play-6a49784b-08c4-4751-a8d8-a1c3eb1ab6e6",
+          "appstore-14832204154",
+          "play-a8185ee1-931e-4d56-94e8-47edfc938a99",
+          "play-a950b24d-0760-4ca4-9899-b36e327a6e57",
+          "play-2c7dcabf-fbb6-4e3e-9213-d64d2ef670a4",
+          "play-38619c4f-64d5-48eb-bcf3-febe8c837d99"
+        ]
+      },
+      {
+        "category": "margin_or_mtf_charges",
+        "label": "Margin, MTF or delayed-payment charges",
+        "mentions": 9,
+        "priceComplaints": 2,
+        "confusion": 4,
+        "earlierConfusion": 3,
+        "recentConfusion": 1,
+        "evidenceIds": [
+          "play-494b5f75-b78a-4b7a-8a3c-c7c2507b03dd",
+          "play-66f82e48-5b76-4bd3-bbcb-ab0b29c365c4",
+          "play-5fc24cb2-173b-4984-afd5-797a8aaee3f1",
+          "play-29022779-6c2e-4416-9e38-29a658a38a63"
+        ]
+      },
+      {
+        "category": "withdrawal_or_transfer_fees",
+        "label": "Withdrawal, transfer or payment fees",
+        "mentions": 5,
+        "priceComplaints": 0,
+        "confusion": 4,
+        "earlierConfusion": 1,
+        "recentConfusion": 3,
+        "evidenceIds": [
+          "play-616b67a8-37d7-484a-b5d1-c3f46dd9dbbc",
+          "play-80f96f1d-ac0d-434e-8e50-3328ea8dd507",
+          "play-f95d63a9-22a8-4eac-8b10-9d741a0b8937",
+          "play-7f5595cd-ef77-4661-93d8-17e01ac81284"
+        ]
+      },
+      {
+        "category": "other_fee",
+        "label": "Other fees or charges",
+        "mentions": 12,
+        "priceComplaints": 10,
+        "confusion": 2,
+        "earlierConfusion": 2,
+        "recentConfusion": 0,
+        "evidenceIds": [
+          "play-570afc7c-6cd2-4d56-afb8-5a4daf7dbc5d",
+          "play-97f8c43c-c22e-4a57-bb76-43a4650e2ad9"
+        ]
+      },
+      {
+        "category": "subscription_or_api_fee",
+        "label": "Subscription or API charges",
+        "mentions": 2,
+        "priceComplaints": 0,
+        "confusion": 2,
+        "earlierConfusion": 2,
+        "recentConfusion": 0,
+        "evidenceIds": [
+          "play-417e2591-9d7b-4d74-8169-db2a5e5a0a51",
+          "play-a5181183-63ff-40d7-8f5e-8585229c1f78"
+        ]
+      }
+    ],
+    "totalMentions": 95,
+    "totalConfusion": 23
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "role": "explainer",
+      "url": "https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies",
+      "ok": true,
+      "checkedAt": "2026-12-22T04:44:52.937Z",
+      "error": null
+    },
+    {
+      "id": "S2",
+      "role": "explainer",
+      "url": "https://groww.in/pricing",
+      "ok": true,
+      "checkedAt": "2026-12-22T04:44:52.937Z",
+      "error": null
+    },
+    {
+      "id": "S3",
+      "role": "supporting",
+      "url": "https://groww.in/help/stocks,-f&o,-ipo-&-mtf/discoverable/what-are-the-different-charges-mentioned-in-the-report",
+      "ok": true,
+      "checkedAt": "2026-12-22T04:44:52.937Z",
+      "error": null
+    },
+    {
+      "id": "S4",
+      "role": "supporting",
+      "url": "https://groww.in/help/stocks,-f&o,-ipo-&-mtf/searchable/when-are-dp-charges-levied",
+      "ok": true,
+      "checkedAt": "2026-12-22T04:44:52.937Z",
+      "error": null
+    },
+    {
+      "id": "S5",
+      "role": "supporting",
+      "url": "https://groww.in/help/payments-&-withdrawals/payments-charges/apart-from-brokerage--what-fees-am-i-charged--93",
+      "ok": true,
+      "checkedAt": "2026-12-22T04:44:52.937Z",
+      "error": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "sourceId": "S2",
+      "url": "https://groww.in/pricing",
+      "score": 0.8404,
+      "text": "ties Transaction Tax) 0.025%\nSELL\n0.1%\nBUY SELL\nStamp Duty 0.003%\nBUY\n0.015%\nBUY\nExchange Transaction charge NSE: 0.00307%\nBSE: 0.00375%\nBUY SELL\nNSE: 0.00307%\nBSE: 0.00375%\nBUY SELL\nSEBI Turnover charge 0.0001%\nBUY SELL\n0.0001%\nBUY SELL\nDP charges (per sell transaction) ₹0\nBUY SELL\nDepository: ₹3.5 (male)\nand ₹3.25 (female)\nGroww: ₹16.5\n(₹0 for SELL\nInvestor Protection Fund Trust charge NSE: 0.0001%\nBUY SELL\nNSE: 0.0001%\nBUY SELL\nPenalties Auto Square-off charges\nfor open intraday positions by system\n₹50 per position\nAuction\nIf unable to deliver a stock (not in demat)\nAs per actual penalty by exchange\nDelayed payment charges (DPC)\n0.05% per day (inclusive of GST), simple interest, compounded monthly\nPledge\n₹20 per ISIN, for Pledge/Unpledge order\n18% GST\nOn Brokerage, DP charges, Exchange Transaction charges, IPFT, SEBI Turnover charges, Delayed payment charges, DDPI charges, KYC"
+    },
+    {
+      "id": "E2",
+      "sourceId": "S1",
+      "url": "https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies",
+      "score": 0.7541,
+      "text": "ct to levy and collection of stamp duty for transaction in securities made through stock exchange and accordingly with effect from July 1, 2020, being the notified date, stamp duty is levied and collected by Clearing Corporations authorised by Stock Exchanges.\nGoods and Service Tax (GST)\nCategory\nTax Rate\nPayable By\nStock brokers Services\n18.00% (GST)\nBrokers and collected from their clients.\nSecurities Transaction Tax (STT)\nSR. NO.\nTAXABLE SECURITIES TRANSACTION\nRATES W.E.F. APRIL 1, 2026\nRATES UPTO MARCH 31, 2026\nPAYABLE BY\n1\nPurchase of an equity share in a company or a unit of a business trust, where such contract is settled by the actual delivery or transfer of such share or unit.\n0.100 per cent\n0.100 per cent\nPurchaser- on the value of taxable securities transaction based on the volume weighted average price.\nPurchase of a unit of an equity oriented fund, where such contract is"
+    },
+    {
+      "id": "E3",
+      "sourceId": "S1",
+      "url": "https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies",
+      "score": 0.7319,
+      "text": "SEBI Turnover Fees, STT and Other levies - NSE India\nCAS\nOption Chain\nMarket Turnover\nListings\nIPO\nCirculars\nDaily Report\nHolidays\nCorporates\nPress Releases\nContact Us\nEnglish\nEnglish\nहिन्दी (Hindi)\nमराठी (Marathi)\nગુજરાતી (Gujarati)\nবাংলা (Bengali)\nಕನ್ನಡ (Kannada)\nதமிழ் (Tamil)\nతెలుగు (Telugu)\nਪੰਜਾਬੀ (Punjabi)\nമലയാളം (Malayalam)\nଓଡ଼ିଆ (Oriya)\nঅসমীয়া (Assamese)\nاردو (Urdu)\nFont Size\nA+ |\nReset |\nA-\nContrast\nHigh Contrast |\nReset\nView All\n( %)\nStreaming\nStreaming\nToggle streaming\non\noff\nStreaming Speed\nSlow\nMedium\nFast\n( %)\nIndicative CTS VWAP\n( %)\nIndicative close\n( %)\n( %)\nFutures\n|\nMarket Capitalization\n|\nHome\nAbout\nAbout NSE\nAbout Us\nStructure & Key Personnel\nAwards and Recognitions\nRegulations\nEvent Gallery\nMedia\nHolidays\nCareers\nContact Us\nNSE Group companies\nNAL Academy Limited\nNSE Clearing\nNSE Data & Analytics\nNSE Foundation\nNSE Indices\nNSE International Exchange\nNSE"
+    },
+    {
+      "id": "E4",
+      "sourceId": "S1",
+      "url": "https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies",
+      "score": 0.708,
+      "text": "istics\nService request by RTAs\nDecision of Regulatory Oversight Committee\nUseful Links\nSEBI Turnover Fees, STT and Other levies\nSEBI Turnover fees\nSr. No.\nNature of securities\nRate of Fee\n1.\nAll sale and purchase transactions in securities other than debt securities\n0.0001 per cent of the price at which the securities are purchased or sold (Rs.10 per crore)\n2\nAll sale and purchase transactions in debt securities\n0.000025 per cent of the price at which the securities are purchased or sold (Rs.2.5 per crore)\nStamp Duty\nType of Security\nApplicable Stamp Duty Rate\nApplicable on\nTransfer of Security other than debenture on delivery basis\n0.015%\nBuyer\nTransfer of Security other than debenture on non-delivery basis\n0.003%\nBuyer\nTransfer of Debentures\n0.0001%\nBuyer\nDerivatives - Equity Futures\n0.002%\nBuyer\nDerivatives - Equity Options\n0.003%\nBuyer\nCurrency and interest rate"
+    },
+    {
+      "id": "E5",
+      "sourceId": "S1",
+      "url": "https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies",
+      "score": 0.6952,
+      "text": "e volume weighted average price.\n3\nSale of an equity share in a company or a unit of an equity oriented fund or a unit of a business trust, where such contract is settled otherwise than by the actual delivery or transfer of such share or unit.\n0.025 per cent\n0.025 per cent\nSeller - on the value of taxable securities transaction based on the volume weighted average price.\n4a\nSale of an option in securities\n0.15 per cent\n0.10 per cent\nSeller - on the option premium.\n4b\nSale of an option in securities, where option is exercised\n0.15 per cent\n0.125 per cent\nPurchaser - On Intrinsic value w.e.f. 01.09.2019 (prior to Septemebr 1, 2019 -on the settlement price)\n4c\nSale of a futures in securities\n0.05 per cent\n0.02 per cent\nSeller - on the price at which such futures is traded.\nFuther as per SEBI guidelines FII's are required to settle the transactions by delivery only and therefore sr. no.3 of"
+    },
+    {
+      "id": "E6",
+      "sourceId": "S1",
+      "url": "https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies",
+      "score": 0.6826,
+      "text": "ansaction type ”Redemption & SWITCH” cut off time is 15:00\nInstrument type in Equity includes fully paid equity shares/ETFs, units of REITs/INVITs and partly paid equity shares\nAverage Trade Value = Total Traded Value / Total Number of Trades\n#“No. of Orders” represents all order messages received i.e.: Orders confirmed, modified, cancelled and rejected\nHome\nInvest\nFirst time Investor\nCharges and Taxes\nSEBI Turnover Fees, STT and Other levies\nSEBI Turnover Fees, STT and Other levies\nInvestor Education\nInvestor's Home\nHow to open an Trading account\nGetting Started\nOpening an Account\nHow to connect to NSE\nCharges and Taxes\nTaxation\nStamp Duty\nIncome Tax for Foreign Investors\nSEBI Turnover Fees, STT and Other levies\nInvestor Awareness\nInvestor Charter\nWorld Investor Week 2026\nWorld Investor Week 2025\nProtection from Fraud\nBe a Smart Investor\nKnow your Rights & Responsibilities\nDo's and"
+    },
+    {
+      "id": "E7",
+      "sourceId": "S2",
+      "url": "https://groww.in/pricing",
+      "score": 0.6679,
+      "text": "ory charges Rs. 3.5 + Groww charges Rs. 16.5 + GST | Restat-SOA/Redemption: Rs. 20 + GST | DDPI charges: Rs. 100 + GST | Depository charges for Women: Rs. 3.25\nUPI Mandate balance charges\nEquity brokerage for those using UPI Mandate balance is 1% of the order value, no maximum cap.\nGroww Invest Tech Private Limited (formerly known as Nextbillion Technology Private Limited)\nSEBI - Stock Broker - INZ000301838; Trading Member of NSE (ID – 90187) & BSE (ID- 6699) | MCX (ID- 57420) | SEBI - DP ID - IN-DP-417-2019; Depository Participant (DP) of CDSL (DP ID - 88700/88701/88702) & NSDL (ID- IN304480)\nVaishnavi Tech Park, South Tower, 3rd Floor Sarjapur Main Road, Bellandur, Bengaluru – 560103 Karnataka\nContact Us\nDownload the App\nGROWW\nAbout Us Pricing Blog Media & Press Careers Help & Support Trust & Safety Investor Relations\nPRODUCTS\nStocks F&O MTF ETF IPO Mutual Funds Commodities Groww"
+    },
+    {
+      "id": "E8",
+      "sourceId": "S2",
+      "url": "https://groww.in/pricing",
+      "score": 0.6549,
+      "text": "Brokerage Charges & Pricing | Groww\nStocks\nInvest in Stocks\nInvest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.\nIntraday\nMonitor top intraday performers in real time\nETF Screener\nGet the best of Mutual Funds and flexibility of Stocks\nIPO\nTrack upcoming and ongoing IPOs\nMTFs\nBuy now, pay later\nStock Screener\nFilter based on RSI, PE ratio and more\nStock Events\nDividends, bonus, buybacks and more\nDemat Account\nBegin your stock market journey\nShare Market Today\nLive news updates from stock market\nF&O\nTrade in Futures & Options\nTrade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space\nIndices\nTrack markets across the globe\nTerminal\nTrack charts, orders, positions, watchlists in one place\nOption chain\nAnalyse chains, view payoffs, create baskets\nPledge\nGet extra"
+    }
+  ],
+  "pulseWords": 232,
+  "explainerCitations": [
+    [
+      "E2",
+      "E5"
+    ],
+    [
+      "E4"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1",
+      "E2"
+    ],
+    [
+      "E2",
+      "E5"
+    ]
+  ]
+}

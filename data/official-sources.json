@@ -1,0 +1,41 @@
+{
+  "topic": "Trade charges on sell orders and how they reduce the amount received",
+  "note": "role 'explainer' sources are the only ones quoted in the customer explainer. 'supporting' sources are fetched, checked and listed in the source list.",
+  "sources": [
+    {
+      "id": "S1",
+      "role": "explainer",
+      "publisher": "NSE India (official exchange)",
+      "title": "SEBI turnover fees, STT and other levies",
+      "url": "https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies"
+    },
+    {
+      "id": "S2",
+      "role": "explainer",
+      "publisher": "Groww (official pricing page)",
+      "title": "Brokerage charges and pricing",
+      "url": "https://groww.in/pricing"
+    },
+    {
+      "id": "S3",
+      "role": "supporting",
+      "publisher": "Groww Help Centre",
+      "title": "What are the different charges mentioned in the report?",
+      "url": "https://groww.in/help/stocks,-f&o,-ipo-&-mtf/discoverable/what-are-the-different-charges-mentioned-in-the-report"
+    },
+    {
+      "id": "S4",
+      "role": "supporting",
+      "publisher": "Groww Help Centre",
+      "title": "When are DP charges levied?",
+      "url": "https://groww.in/help/stocks,-f&o,-ipo-&-mtf/searchable/when-are-dp-charges-levied"
+    },
+    {
+      "id": "S5",
+      "role": "supporting",
+      "publisher": "Groww Help Centre",
+      "title": "Apart from brokerage, what fees am I charged?",
+      "url": "https://groww.in/help/payments-&-withdrawals/payments-charges/apart-from-brokerage--what-fees-am-i-charged--93"
+    }
+  ]
+}

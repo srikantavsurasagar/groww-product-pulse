@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Groww weekly product pulse — interactive demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <p class="eyebrow">Interactive demo · live analysis · browser-only approvals</p>
+        <h1>Groww weekly product pulse</h1>
+        <p class="muted" id="report-subtitle">Eight weeks of public App Store and Google Play reviews, clustered into themes, quotes and one fee clarification.</p>
+        <p class="muted report-meta" id="report-meta">Latest report: 2026-12-22 04:44 UTC · pulse-2026-12-22-80b4f437</p>
+      </div>
+      <div class="hero-actions">
+        <button type="button" class="button" id="run-analysis">Run Analysis</button>
+        <a class="button secondary" id="pulse-pdf-link" href="assets/weekly-pulse-2026-12-22.pdf">Pulse PDF</a>
+        <a class="button secondary" id="explainer-pdf-link" href="assets/fee-explainer-2026-12-22.pdf">Explainer PDF</a>
+      </div>
+    </header>
+    <p id="analysis-status" class="analysis-status" role="status" aria-live="polite"></p>
+
+    <div class="banner">
+      <strong>Simulated approvals only — nothing on this page can write to Notion or Gmail.</strong>
+      Run Analysis calls the server to analyse the public review dataset and update the report below. Click an approval request to inspect its payload, preview the Notion update or Gmail draft, and approve or reject to simulate the decision. Decisions stay in this browser tab. The real app requires sign-in and records real decisions in its audit log.
+    </div>
+
+    <section class="metrics" id="metrics" aria-label="Run summary">
+      <div class="metric"><strong>682</strong><span>one- to three-star reviews</span></div>
+      <div class="metric"><strong>77 / 605</strong><span>App Store / Google Play</span></div>
+      <div class="metric"><strong>232</strong><span>words in the pulse (limit 250)</span></div>
+      <div class="metric"><strong>10 of 64</strong><span>fee reviews confused by trade charges</span></div>
+    </section>
+
+    <p class="flow">Reviews → embeddings → themes → verbatim quotes → fee classification → official-source RAG → pulse + explainer → <strong>human approval</strong> → Notion / Gmail</p>
+
+    <main class="grid">
+      <section class="card">
+        <h2>Top themes</h2>
+        <ol class="list" id="themes-list"><li>
+      <strong>Poor Support And Service: </strong>
+      <span>270 reviews (40%), 166 in the recent half of the window. Users complain about unhelpful customer service, slow withdrawals, app bugs resulting in financial losses, and difficulties with trading and account management.</span>
+    </li><li>
+      <strong>High Fees And Losses: </strong>
+      <span>126 reviews (18%), 71 in the recent half of the window. Users complain about excessively high brokerage charges, hidden fees, taxes, server issues, and trading losses caused by app lags and order execution delays.</span>
+    </li><li>
+      <strong>Trading Lag and Glitches: </strong>
+      <span>114 reviews (17%), 59 in the recent half of the window. Users complain about app lagging, freezing, and failing to update live prices and charts during trading sessions, resulting in financial losses.</span>
+    </li></ol>
+      </section>
+
+      <section class="card">
+        <h2>Fee issue from reviews</h2>
+        <div id="fee-issue-content">
+          <p><strong>Trade charges on buy and sell orders</strong></p>
+          <p class="muted">10 reviews say the charge is unclear, hidden or unexpected. 64 fee-related reviews in total; 50 only say it is high.</p>
+          <p class="note">The original plan was exit load. It appears in <strong>0</strong> of the 682 reviews, so the explainer follows what reviewers actually raised: trade charges shown at sell and in the P&amp;L.</p>
+        </div>
+      </section>
+
+      <section class="card wide">
+        <h2>User quotes</h2>
+        <div id="quotes-list"><blockquote class="quote">
+      <p>"Worst service by groww, no proper feedback or resolution for customer queries"</p>
+      <footer class="muted">Poor Support And Service · Google Play · 1 star · 2026-11-07</footer>
+    </blockquote><blockquote class="quote">
+      <p>"They are overcharging people—the fees are the highest here."</p>
+      <footer class="muted">High Fees And Losses · Google Play · 1 star · 2026-11-19</footer>
+    </blockquote><blockquote class="quote">
+      <p>"I am using it since 1.5 years but it's hanging now and lagging I cant trade as per my wish because it's stuck please look in this matter"</p>
+      <footer class="muted">Trading Lag and Glitches · Google Play · 2 stars · 2026-11-02</footer>
+    </blockquote></div>
+      </section>
+
+      <section class="card wide">
+        <h2>Weekly product pulse</h2>
+        <div class="markdown" id="pulse-markdown"><h1>Weekly Product Pulse: Groww</h1>
+<p>Week of 22 Dec 2026. 682 one- to three-star reviews from 26 Oct 2026 to 21 Dec 2026 (App Store 77, Google Play 605).</p>
+<h2>Summary of top themes</h2>
+<p>User feedback is heavily dominated by Poor Support And Service with 270 reviews, followed by High Fees And Losses with 126 reviews. Trading Lag and Glitches also accounts for 114 reviews.</p>
+<ol>
+<li><strong>Poor Support And Service</strong>: 270 reviews (40%)</li>
+<li><strong>High Fees And Losses</strong>: 126 reviews (18%)</li>
+<li><strong>Trading Lag and Glitches</strong>: 114 reviews (17%)</li>
+</ol>
+<h2>Supporting quotes</h2>
+<blockquote>&quot;Worst service by groww, no proper feedback or resolution for customer queries&quot; (Google Play, 1 star, 7 Nov 2026)</blockquote>
+<blockquote>&quot;They are overcharging people—the fees are the highest here.&quot; (Google Play, 1 star, 19 Nov 2026)</blockquote>
+<blockquote>&quot;I am using it since 1.5 years but it's hanging now and lagging I cant trade as per my wish because it's stuck please look in this matter&quot; (Google Play, 2 stars, 2 Nov 2026)</blockquote>
+<h2>Key observation</h2>
+<p>Support and service issues have worsened significantly, rising from 104 earlier reviews to 166 recent reviews. Users continue to complain about trade charges on buy and sell orders.</p>
+<h2>Action ideas</h2>
+<ol>
+<li>Improve customer support response times and resolution quality.</li>
+<li>Investigate and address server lags to prevent trading execution delays.</li>
+<li>Clarify trade charges on buy and sell orders to reduce user confusion.</li>
+</ol></div>
+      </section>
+
+      <section class="card wide">
+        <h2>Customer fee explainer</h2>
+        <div id="explainer-content">
+          <p class="muted">Trade charges on sell orders and how they reduce the amount you receive</p>
+          <ul class="list"><li>Securities Transaction Tax is triggered by the sale or transfer of taxable securities and is paid by the seller based on the volume weighted average price or traded price.</li><li>SEBI turnover fees apply to all sale and purchase transactions in securities, charged at 0.0001 per cent of the price for non-debt securities and 0.000025 per cent for debt securities, and are payable by the participants.</li><li>Exchange transaction charges apply to buy and sell orders on NSE at 0.00307% and BSE at 0.00375%, and Investor Protection Fund Trust charges apply to buy and sell orders at 0.0001%.</li><li>Goods and Service Tax at 18.00% applies to stock broker services and is payable by clients, and GST also applies to brokerage, DP charges, exchange transaction charges, IPFT, SEBI turnover charges, delayed payment charges, DDPI charges, and KYC.</li><li>Rates are subject to change and the current rates are listed in the official pricing and tax schedules.</li></ul>
+          <p class="muted">Official sources: <a href="https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies" target="_blank" rel="noopener noreferrer">NSE India (official exchange)</a> · <a href="https://groww.in/pricing" target="_blank" rel="noopener noreferrer">Groww (official pricing page)</a></p>
+          <p class="muted">Last checked: 22 Dec 2026</p>
+        </div>
+      </section>
+
+      <section class="card wide">
+        <h2>Email draft (not sent)</h2>
+        <div id="email-content">
+          <p class="muted">Subject: Weekly Product Pulse + Customer Clarification — 22 Dec 2026 · No recipient set (draft only)</p>
+          <pre class="preview email-preview">To: (no recipient: draft only)
+Subject: Weekly Product Pulse + Customer Clarification — 22 Dec 2026
+
+Hi team,
+
+Please review the weekly product pulse and the customer clarification below. This is a draft. It has not been sent.
+
+WEEKLY PRODUCT PULSE
+
+Weekly Product Pulse: Groww
+Week of 22 Dec 2026. 682 one- to three-star reviews from 26 Oct 2026 to 21 Dec 2026 (App Store 77, Google Play 605).
+
+Summary of top themes
+User feedback is heavily dominated by Poor Support And Service with 270 reviews, followed by High Fees And Losses with 126 reviews. Trading Lag and Glitches also accounts for 114 reviews.
+1. Poor Support And Service: 270 reviews (40%)
+2. High Fees And Losses: 126 reviews (18%)
+3. Trading Lag and Glitches: 114 reviews (17%)
+
+Supporting quotes
+&quot;Worst service by groww, no proper feedback or resolution for customer queries&quot; (Google Play, 1 star, 7 Nov 2026)
+&quot;They are overcharging people—the fees are the highest here.&quot; (Google Play, 1 star, 19 Nov 2026)
+&quot;I am using it since 1.5 years but it's hanging now and lagging I cant trade as per my wish because it's stuck please look in this matter&quot; (Google Play, 2 stars, 2 Nov 2026)
+
+Key observation
+Support and service issues have worsened significantly, rising from 104 earlier reviews to 166 recent reviews. Users continue to complain about trade charges on buy and sell orders.
+
+Action ideas
+1. Improve customer support response times and resolution quality.
+2. Investigate and address server lags to prevent trading execution delays.
+3. Clarify trade charges on buy and sell orders to reduce user confusion.
+
+CUSTOMER CLARIFICATION (REUSABLE SUPPORT SNIPPET)
+
+Trade charges on sell orders and how they reduce the amount you receive
+- Securities Transaction Tax is triggered by the sale or transfer of taxable securities and is paid by the seller based on the volume weighted average price or traded price.
+- SEBI turnover fees apply to all sale and purchase transactions in securities, charged at 0.0001 per cent of the price for non-debt securities and 0.000025 per cent for debt securities, and are payable by the participants.
+- Exchange transaction charges apply to buy and sell orders on NSE at 0.00307% and BSE at 0.00375%, and Investor Protection Fund Trust charges apply to buy and sell orders at 0.0001%.
+- Goods and Service Tax at 18.00% applies to stock broker services and is payable by clients, and GST also applies to brokerage, DP charges, exchange transaction charges, IPFT, SEBI turnover charges, delayed payment charges, DDPI charges, and KYC.
+- Rates are subject to change and the current rates are listed in the official pricing and tax schedules.
+
+Sources:
+https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies
+https://groww.in/pricing
+
+Last checked: 22 Dec 2026</pre>
+        </div>
+      </section>
+
+      <section class="card wide approval-demo" id="approval-demo">
+        <div class="section-head">
+          <div>
+            <h2>Approval requests — interactive demo</h2>
+            <p class="muted">Click a request to see its details and preview the proposed Notion update or Gmail draft. Approve or reject to simulate the decision. This demo only changes state in your browser; it cannot call Notion or Gmail.</p>
+          </div>
+          <button type="button" id="demo-reset">Reset demo</button>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter requests by status" id="demo-filters"></div>
+        <p id="demo-message" class="demo-message" role="status"></p>
+        <div class="approval-layout">
+          <div class="request-list" id="demo-requests" aria-label="Approval requests"></div>
+          <div class="request-detail" id="demo-detail" aria-live="polite"></div>
+        </div>
+        <div class="demo-activity">
+          <h3>Simulated activity (this browser tab only)</h3>
+          <ul id="demo-activity" class="list"><li class="muted">No simulated decisions yet.</li></ul>
+        </div>
+      </section>
+
+      <section class="card wide">
+        <h2>Audit trail for this run</h2>
+        <p class="muted">The live app writes every decision to <code>outputs/approval-log.jsonl</code>, including who decided. This table shows recorded decisions for the report above. Simulated decisions in the demo are not written to this log.</p>
+        <div id="audit-content"><table class="audit-table"><thead><tr><th>Event</th><th>Tool</th><th>When</th></tr></thead><tbody><tr><td>approved</td><td>notion.API-patch-block-children</td><td>2026-12-22 04:56 UTC</td></tr><tr><td>executed</td><td>notion-append</td><td>2026-12-22 04:56 UTC</td></tr></tbody></table></div>
+      </section>
+
+      <section class="card wide">
+        <h2>Downloads and sources</h2>
+        <p class="muted">The generated artifacts and the review sample are public. Credentials and Notion page IDs are not included.</p>
+        <div class="downloads" id="downloads-list"><a href="assets/weekly-pulse-2026-12-22.pdf">weekly-pulse.pdf</a>
+<a href="assets/fee-explainer-2026-12-22.pdf">fee-explainer.pdf</a>
+<a href="assets/notes-entry-2026-12-22.json">notes-entry.json</a>
+<a href="assets/email-draft-2026-12-22.txt">email-draft.txt</a>
+<a href="assets/sources-2026-12-22.md">sources.md</a>
+<a href="assets/analysis-2026-12-22.json">analysis.json</a>
+<a href="assets/reviews.csv">reviews.csv</a>
+<a href="assets/collection-report.json">collection-report.json</a></div>
+      </section>
+    </main>
+
+    <footer class="site">
+      Public Groww reviews from the App Store and Google Play. Fee facts from NSE India and Groww's official pricing page. Run Analysis runs the live pipeline in a serverless function and stores the latest report; approval decisions in this demo stay in the browser.
+    </footer>
+    <script src="demo-data.js" defer></script>
+    <script src="demo.js" defer></script>
+  </body>
+</html>
